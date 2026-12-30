@@ -1,0 +1,41 @@
+name: busy_button
+description: >-
+  A button that shows a spinner until its action is done and ignores a second tap. Cupertino on iOS and macOS,
+  Material elsewhere, or any button of your own.
+version: 0.1.0
+homepage: https://github.com/edura-labs/busy_button
+repository: https://github.com/edura-labs/busy_button
+issue_tracker: https://github.com/edura-labs/busy_button/issues
+topics:
+  - button
+  - loading
+  - async
+  - spinner
+  - ui
+
+screenshots:
+  - description: A payment fails, is tried again, and ends with a tick.
+    path: doc/send_light.webp
+  - description: Every kind of button with its spinner, and one that is not from this package.
+    path: doc/kinds_light.webp
+
+environment:
+  sdk: ^3.6.0
+  flutter: ">=3.27.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_lints: ">=5.0.0 <7.0.0"
+  flutter_test:
+    sdk: flutter
+
+platforms:
+  android:
+  ios:
+  linux:
+  macos:
+  web:
+  windows:
